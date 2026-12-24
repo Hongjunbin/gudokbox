@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GudokBox | 구독 관리</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="GudokBox 홈">
+        <span class="brand-mark">G</span><span>GudokBox</span>
+      </a>
+
+      <nav class="main-nav" aria-label="주 메뉴">
+        <a class="nav-link active" href="#home" data-page="홈"><span class="nav-icon">⌂</span>홈</a>
+        <a class="nav-link" href="#subscriptions" data-page="구독 관리"><span class="nav-icon">▣</span>구독 관리</a>
+        <a class="nav-link" href="#calendar" data-page="캘린더"><span class="nav-icon">▦</span>캘린더</a>
+        <a class="nav-link" href="#analytics" data-page="분석"><span class="nav-icon">▥</span>분석</a>
+        <a class="nav-link" href="#settings" data-page="설정"><span class="nav-icon">⚙</span>설정</a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="premium-card">
+          <div class="crown">♛</div>
+          <strong>프리미엄으로</strong>
+          <p>더 스마트한 구독 관리!</p>
+          <button class="upgrade-btn" type="button">업그레이드 <span>→</span></button>
+        </div>
+        <div class="sidebar-foot">© 2026 GudokBox</div>
+      </div>
+    </aside>
+
+    <main class="main-content" id="home">
+      <header class="topbar">
+        <div>
+          <h1>안녕하세요, 홍준빈님!</h1>
+          <p>오늘도 스마트한 구독 생활을 시작해보세요 👋</p>
+        </div>
+        <div class="top-actions">
+          <button class="icon-button notification" aria-label="알림"><span>♧</span><i></i></button>
+          <button class="profile-button" aria-label="프로필"><img src="https://i.pravatar.cc/80?img=12" alt="프로필 사진"></button>
+        </div>
+      </header>
+
+      <section class="dashboard-grid">
+        <div class="left-column">
+          <section class="overview-card">
+            <div class="overview-copy">
+              <span class="eyebrow">이번 달 총 지출</span>
+              <div class="amount">$96.99 <span class="trend">↓ 12%</span></div>
+            </div>
+            <div class="chart-wrap" aria-label="이번 달 지출 추이 그래프">
+              <svg viewBox="0 0 440 116" preserveAspectRatio="none" role="img">
+                <defs>
+                  <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#fff" stop-opacity=".24"/>
+                    <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <path class="chart-area" d="M0 92 C35 84 47 96 78 87 S126 76 151 83 S194 96 224 76 S273 72 302 66 S354 50 377 30 S410 17 440 3 L440 116 L0 116Z"/>
+                <path class="chart-line" d="M0 92 C35 84 47 96 78 87 S126 76 151 83 S194 96 224 76 S273 72 302 66 S354 50 377 30 S410 17 440 3"/>
+              </svg>
+            </div>
+            <div class="overview-side">
+              <span>활성 구독</span>
+              <strong>▣ 5개</strong>
+              <small>다음 결제 예정</small>
+              <b>12월 25일 (목)</b>
+            </div>
+          </section>
+
+          <section class="payments-section">
+            <div class="section-heading">
+              <h2>다가오는 결제 일정</h2>
+              <a href="#calendar" class="more-link">더보기 <span>›</span></a>
+            </div>
+            <div class="payment-list">
+              <article class="payment-row">
+                <div class="service-icon netflix">N</div>
+                <div class="service-name"><strong>Netflix</strong></div>
+                <time>12월 25일 (목)</time>
+                <strong class="price">$15.99</strong>
+                <span class="countdown">D-2</span>
+              </article>
+              <article class="payment-row">
+                <div class="service-icon youtube"><span>▶</span></div>
+                <div class="service-name"><strong>YouTube Premium</strong></div>
+                <time>12월 28일 (일)</time>
+                <strong class="price">$13.99</strong>
+                <span class="countdown">D-5</span>
+              </article>
+              <article class="payment-row">
+                <div class="service-icon adobe">✿</div>
+                <div class="service-name"><strong>Adobe Creative Cloud</strong></div>
+                <time>12월 30일 (화)</time>
+                <strong class="price">$59.99</strong>
+                <span class="countdown">D-7</span>
+              </article>
+            </div>
+          </section>
+        </div>
+
+        <aside class="right-column">
+          <section class="calendar-promo">
+            <div class="calendar-illustration" aria-hidden="true">
+              <div class="calendar-rings"><i></i><i></i></div>
+              <div class="calendar-paper">
+                <div class="calendar-top"></div>
+                <div class="calendar-grid">
+                  <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                </div>
+              </div>
+              <div class="check-bubble">✓</div>
+            </div>
+            <div class="promo-copy">
+              <h2>구독 결제일을<br>잊지 마세요!</h2>
+              <p>캘린더에서 한눈에 확인해요.</p>
+              <a href="#calendar" class="calendar-btn">캘린더 보기 <span>→</span></a>
+            </div>
+          </section>
+        </aside>
+      </section>
+
+      <section class="lower-section">
+        <div class="section-heading">
+          <h2>내 구독 서비스</h2>
+          <a href="#subscriptions" class="more-link">전체 보기 <span>›</span></a>
+        </div>
+        <div class="subscription-cards">
+          <article class="mini-subscription"><div class="service-icon netflix">N</div><div><strong>Netflix</strong><small>다음 결제 12월 25일</small></div><b>$15.99</b></article>
+          <article class="mini-subscription"><div class="service-icon youtube"><span>▶</span></div><div><strong>YouTube Premium</strong><small>다음 결제 12월 28일</small></div><b>$13.99</b></article>
+          <article class="mini-subscription"><div class="service-icon adobe">✿</div><div><strong>Adobe CC</strong><small>다음 결제 12월 30일</small></div><b>$59.99</b></article>
+        </div>
+      </section>
+    </main>
+  </div>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
