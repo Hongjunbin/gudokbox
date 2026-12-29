@@ -23,6 +23,9 @@ dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-security'
     implementation 'org.springframework.boot:spring-boot-starter-validation'
     implementation 'org.springframework.boot:spring-boot-starter-webmvc'
+    implementation 'io.jsonwebtoken:jjwt-api:0.12.6'// JWT 생성, 파싱 등에 필요한 API 제공
+    runtimeOnly 'io.jsonwebtoken:jjwt-impl:0.12.6' // JWT 기능의 실제 구현체
+    runtimeOnly 'io.jsonwebtoken:jjwt-jackson:0.12.6' // JSON 직렬화 및 역직렬화 처리
     implementation 'me.paulschwarz:spring-dotenv:5.1.0'
     compileOnly 'org.projectlombok:lombok'
     runtimeOnly 'org.postgresql:postgresql'
