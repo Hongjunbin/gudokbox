@@ -20,6 +20,10 @@ public class UserController {
         return ResponseEntity.status(HttpStatus.CREATED).body("회원가입 완료");
     }
 
+    @PostMapping("/login")
+    public ResponseEntity<String> login(@Valid @RequestBody LoginRequest request) {
+        return ResponseEntity.ok(userService.login(request));
+    }
 
 
 }
